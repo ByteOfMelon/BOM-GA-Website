@@ -1,0 +1,638 @@
+{
+    "year": 2026,
+    "categories": [
+        {
+            "name": "Best PlayStation Exclusive Game of All Time",
+            "description": "The best game that is exclusive to any PlayStation platform (PS1-5). The games must have been exclusive to PlayStation console(s) for at least two full years (24 months).",
+            "order": 1,
+            "nominees": [
+                {
+                    "name": "Metal Gear Solid 3: Snake Eater (2004, PS2)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/metal-gear-solid-3-snake-eater.webp"
+                },
+                {
+                    "name": "The Last of Us (2013, PS3)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/the-last-of-us.webp"
+                },
+                {
+                    "name": "Bloodborne (2015, PS4)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/bloodborne.webp"
+                },
+                {
+                    "name": "Astro Bot (2024, PS5)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/astro-bot.webp"
+                },
+                {
+                    "name": "Shadow of the Colossus (2005, PS2)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/shadow-of-the-colossus.webp"
+                },
+                {
+                    "name": "inFAMOUS 2 (2011, PS3)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/infamous-2.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best DLC of 2026",
+            "description": "The best downloadable content (DLC) released for an existing game. The game does not have to be from this year, but the DLC itself does.",
+            "order": 2,
+            "nominees": [
+                {
+                    "name": "DOOM: The Dark Ages | Revelations",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/doom-the-dark-ages-revelations.webp"
+                },
+                {
+                    "name": "Pokémon Pokopia: Bubbly Basin",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/pokemon-pokopia-bubbly-basin.webp"
+                },
+                {
+                    "name": "Dragon's Dogma 2: Dark Arisen",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/dragons-dogma-2-dark-arisen.webp"
+                },
+                {
+                    "name": "Diablo IV: Lord of Hatred",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/diablo-iv-lord-of-hatred.webp"
+                },
+                {
+                    "name": "Dave the Diver: In the Jungle",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/dave-the-diver-in-the-jungle.webp"
+                }
+            ]
+        },
+        {
+            "name": "Most AI-Generated Game of All Time",
+            "description": "The most Claude'd/ChatGPT'd/Gemini'd up game you could ever imagine.",
+            "order": 3,
+            "nominees": [
+                {
+                    "name": "Fortnite",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/fortnite.webp"
+                },
+                {
+                    "name": "Fortnite",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/fortnite.webp"
+                },
+                {
+                    "name": "Fortnite",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/fortnite.webp"
+                },
+                {
+                    "name": "Fortnite",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/fortnite.webp"
+                },
+                {
+                    "name": "Fortnite",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/fortnite.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Action RPG of 2026",
+            "description": "This award is presented to the best action role-playing game (RPG) that was released in 2026.",
+            "order": 4,
+            "nominees": [
+                {
+                    "name": "The Blood of Dawnwalker",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/the-blood-of-dawnwalker.webp"
+                },
+                {
+                    "name": "Phantom Blade Zero",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/phantom-blade-zero.webp"
+                },
+                {
+                    "name": "Nioh 3",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/nioh-3.webp"
+                },
+                {
+                    "name": "Queen's Domain",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/queens-domain.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Video Game Song of 2026",
+            "description": "This award is presented to the best individual song in a game's soundtrack of 2026. Must be an original song created for the game.",
+            "order": 5,
+            "nominees": [
+                {
+                    "name": "Flower in a Hurricane",
+                    "subtitle": "Justice ft. Tame Impala, SZA, and King Gizzard & the Lizard Wizard (Grand Theft Auto VI)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
+                },
+                {
+                    "name": "Sling Sling Sling",
+                    "subtitle": "Mouse: P.I. For Hire",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mouse-pi-for-hire.webp"
+                },
+                {
+                    "name": "guillotina",
+                    "subtitle": "Mewgenics",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mewgenics.webp"
+                },
+                {
+                    "name": "First Light",
+                    "subtitle": "Lana Del Rey & David Arnold (007 First Light)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/007-first-light.webp"
+                },
+                {
+                    "name": "In Death We've Just Begun",
+                    "subtitle": "Poppy, Son Lux & Ryan Lott (Marathon)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/marathon.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Video Game Song of All Time",
+            "description": "This award is presented to the best individual song in a game's soundtrack of all time. Must be an original song created for the game.",
+            "order": 6,
+            "nominees": [
+                {
+                    "name": "One Winged Angel",
+                    "subtitle": "Nobuo Uematsu (Final Fantasy VII, 1997)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/final-fantasy-vii.webp"
+                },
+                {
+                    "name": "Still Alive",
+                    "subtitle": "Jonathan Coulton (Portal, 2007)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/portal.webp"
+                },
+                {
+                    "name": "MEGALOVANIA",
+                    "subtitle": "Toby Fox (Undertale, 2015)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/undertale.webp"
+                },
+                {
+                    "name": "Rivers in the Desert",
+                    "subtitle": "Shoji Meguro and Lyn (Persona 5, 2016)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/persona-5.webp"
+                },
+                {
+                    "name": "Gerudo Valley",
+                    "subtitle": "Koji Kondo (The Legend of Zelda: Ocarina of Time, 1998)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time.webp"
+                },
+                {
+                    "name": "Rainbow Road",
+                    "subtitle": "Kenta Nagata (Mario Kart 64, 1996)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mario-kart-64.webp"
+                },
+                {
+                    "name": "Halo",
+                    "subtitle": "Martin O'Donnell and Michael Salvatori (Halo: Combat Evolved, 2001)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/halo-combat-evolved.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Shooter of 2026",
+            "description": "This award is presented to the best 'shooter game', a type of action game focused on defeating enemies with ranged weapons, that was released in 2026.",
+            "order": 7,
+            "nominees": [
+                {
+                    "name": "007 First Light",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/007-first-light.webp"
+                },
+                {
+                    "name": "Gears of War: E-Day",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/gears-of-war-e-day.webp"
+                },
+                {
+                    "name": "Call of Duty: Modern Warfare 4",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/call-of-duty-modern-warfare-4.webp"
+                },
+                {
+                    "name": "Warhammer 40,000: Boltgun 2",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/warhammer-40000-boltgun-2.webp"
+                },
+                {
+                    "name": "Marathon",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/marathon.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Soundtrack of 2026",
+            "description": "This award is presented to the best soundtrack (music) in a video game released in 2026.",
+            "order": 8,
+            "nominees": [
+                {
+                    "name": "Grand Theft Auto VI",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
+                },
+                {
+                    "name": "Mina the Hollower",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mina-the-hollower.webp"
+                },
+                {
+                    "name": "Cairn",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/cairn.webp"
+                },
+                {
+                    "name": "The Legend of Zelda: Ocarina of Time (Remake)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
+                },
+                {
+                    "name": "Denshattack!",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/denshattack.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Narrative of 2026",
+            "description": "This award is presented to the best narrative (story) in a video game released in 2026.",
+            "order": 9,
+            "nominees": [
+                {
+                    "name": "Grand Theft Auto VI",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
+                },
+                {
+                    "name": "Resident Evil Requiem",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/resident-evil-requiem.webp"
+                },
+                {
+                    "name": "Control Resonant",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/control-resonant.webp"
+                },
+                {
+                    "name": "007 First Light",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/007-first-light.webp"
+                },
+                {
+                    "name": "Pragmata",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/pragmata.webp"
+                }
+            ]
+        },
+        {
+            "name": "Most Neglected Franchise (Currently)",
+            "description": "This award is presented to the most neglected franchise. This category only considers mainline games (or remakes of mainline games) as a new entry in the series.",
+            "order": 10,
+            "nominees": [
+                {
+                    "name": "Banjo-Kazooie",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/banjo-kazooie.webp"
+                },
+                {
+                    "name": "F-Zero",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/f-zero.webp"
+                },
+                {
+                    "name": "Jak & Daxter",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/jak-and-daxter.webp"
+                },
+                {
+                    "name": "Portal",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/portal.webp"
+                },
+                {
+                    "name": "inFAMOUS",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/infamous.webp"
+                },
+                {
+                    "name": "Driver",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/driver.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Art Direction of 2026",
+            "description": "This award is presented to the game with the best art direction released in 2026.",
+            "order": 11,
+            "nominees": [
+                {
+                    "name": "Grand Theft Auto VI",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
+                },
+                {
+                    "name": "Mouse: P.I. For Hire",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mouse-pi-for-hire.webp"
+                },
+                {
+                    "name": "Phantom Blade Zero",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/phantom-blade-zero.webp"
+                },
+                {
+                    "name": "Control Resonant",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/control-resonant.webp"
+                },
+                {
+                    "name": "The Legend of Zelda: Ocarina of Time (Remake)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Voice Performance of 2026",
+            "description": "This award is presented to the actor/actress with the best voice performance in a video game released in 2026.",
+            "order": 12,
+            "nominees": [
+                {
+                    "name": "Manni L. Perez",
+                    "subtitle": "Lucia Caminos (Grand Theft Auto VI)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/manni-l-perez.webp"
+                },
+                {
+                    "name": "Angela Sant'Albano",
+                    "subtitle": "Grace Ashcroft (Resident Evil Requiem)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/angela-sant-albano.webp"
+                },
+                {
+                    "name": "Patrick Gibson",
+                    "subtitle": "James Bond (007 First Light)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/patrick-gibson.webp"
+                },
+                {
+                    "name": "Grace Saif",
+                    "subtitle": "Diana (Pragmata)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/grace-saif.webp"
+                },
+                {
+                    "name": "Rahul Kohli",
+                    "subtitle": "Arjun Devraj (Saros)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/rahul-kohli.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Sound Design of 2026",
+            "description": "This award is presented to the game with the best sound design released in 2026.",
+            "order": 13,
+            "nominees": [
+                {
+                    "name": "Grand Theft Auto VI",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
+                },
+                {
+                    "name": "Resident Evil Requiem",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/resident-evil-requiem.webp"
+                },
+                {
+                    "name": "Star Wars: Galactic Racer",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/star-wars-galactic-racer.webp"
+                },
+                {
+                    "name": "Big Walk",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/big-walk.webp"
+                },
+                {
+                    "name": "Ace Combat 8: Wings of Theve",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/ace-combat-8-wings-of-theve.webp"
+                },
+                {
+                    "name": "Control Resonant",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/control-resonant.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Speedrun Game of 2026",
+            "description": "This award is presented to the best speedrunning game that was released in 2026. This category considers elements such as the popularity of running the game and the development of interesting mechanics to complete runs.",
+            "order": 14,
+            "nominees": [
+                {
+                    "name": "The Legend of Zelda: Ocarina of Time (Remake)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
+                },
+                {
+                    "name": "Resident Evil Requiem",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/resident-evil-requiem.webp"
+                },
+                {
+                    "name": "Don't Stop, Girlypop!",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/dont-stop-girlypop.webp"
+                },
+                {
+                    "name": "Mina the Hollower",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mina-the-hollower.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best Indie Game of 2026",
+            "description": "This award is presented to the best independent (indie) game, or a game released by a studio without AAA backing, released in 2026.",
+            "order": 15,
+            "nominees": [
+                {
+                    "name": "Mina the Hollower",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mina-the-hollower.webp"
+                },
+                {
+                    "name": "Cairn",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/cairn.webp"
+                },
+                {
+                    "name": "Mewgenics",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/mewgenics.webp"
+                },
+                {
+                    "name": "Don't Stop, Girlypop!",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/dont-stop-girlypop.webp"
+                },
+                {
+                    "name": "Big Walk",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/big-walk.webp"
+                }
+            ]
+        },
+        {
+            "name": "Game of the Year",
+            "description": "The best game of 2026 in your opinion. Usually, the game that you had the most fun with, or the game that is advancing the industry forward.",
+            "order": 16,
+            "nominees": [
+                {
+                    "name": "007 First Light",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/007-first-light.webp"
+                },
+                {
+                    "name": "Control Resonant",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/control-resonant.webp"
+                },
+                {
+                    "name": "Grand Theft Auto VI",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
+                },
+                {
+                    "name": "Phantom Blade Zero",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/phantom-blade-zero.webp"
+                },
+                {
+                    "name": "Resident Evil Requiem",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/resident-evil-requiem.webp"
+                },
+                {
+                    "name": "The Legend of Zelda: Ocarina of Time (Remake)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
+                }
+            ]
+        }
+    ]
+}

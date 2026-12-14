@@ -56,7 +56,7 @@
                 <div class="flex" v-else-if="pending_vod">
                     <p>Loading media, please wait...</p>
                 </div>
-                <div class="flex flex-col w-full justify-center space-x-6" v-else-if="vods">
+                <div class="flex flex-col w-full justify-center gap-12" v-else-if="vods">
                     <div v-for="vod in vods">
                         <div v-if="vod.order === 1">
                             <h2 class="text-2xl sm:text-4xl font-extrabold mb-4 grad-title text-shadow-lg">{{ vod.year }}</h2>

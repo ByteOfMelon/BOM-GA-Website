@@ -24,6 +24,7 @@
 										<img :src="n.image" class="w-24" />
 										<div class="flex flex-col text-left">
 											<h3 class="text-base sm:text-xl font-bold">{{ n.name }}</h3>
+											<p class="text-sm sm:text-base" v-if="n.subtitle">{{ n.subtitle }}</p>
 											<p class="text-base sm:text-lg" v-if="shouldShowVotes(c)">{{ n.votes.toLocaleString("en-US") }} {{ n.votes === 1 ? 'vote' : 'votes'}}</p>
 										</div>
 										<div class="flex-grow"></div>

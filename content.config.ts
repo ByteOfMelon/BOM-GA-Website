@@ -55,7 +55,8 @@ export default defineContentConfig({
             name: z.string(),
             votes: z.number(),
             winner: z.boolean(),
-            image: z.string()
+            image: z.string(),
+            subtitle: z.string().optional()
           }))
         }))
       })
