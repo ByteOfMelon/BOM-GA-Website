@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{V as e,W as t,d as n,dt as r,it as i,nt as a,p as o,q as s}from"#entry";import{n as c,r as l,t as u}from"./DHCax_WK.js";var d={},f={class:`container mx-auto`};function p(u,d){return a(),t(`div`,null,[s(c),o(n,{to:`/`,class:`flex w-full items-center justify-center p-8 pb-0`},{default:r(()=>[...d[0]||=[e(`img`,{src:l,class:`w-full lg:w-1/2 2xl:w-1/3`},null,-1)]]),_:1}),e(`div`,f,[i(u.$slots,`default`)])])}var m=u(d,[[`render`,p]]);export{m as default};
