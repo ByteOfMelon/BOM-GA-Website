@@ -2,63 +2,20 @@
     "year": 2026,
     "categories": [
         {
-            "name": "Best PlayStation Exclusive Game of All Time",
-            "description": "The best game that is exclusive to any PlayStation platform (PS1-5). The games must have been exclusive to PlayStation console(s) for at least two full years (24 months).",
+            "name": "Best DLC of 2026",
+            "description": "The best downloadable content (DLC) released for an existing game. The game does not have to be from this year, but the DLC itself does.",
             "order": 1,
             "nominees": [
                 {
-                    "name": "Metal Gear Solid 3: Snake Eater (2004, PS2)",
-                    "winner": false,
-                    "votes": 0,
-                    "image": "/img/nominees/2026/metal-gear-solid-3-snake-eater.webp"
-                },
-                {
-                    "name": "The Last of Us (2013, PS3)",
-                    "winner": false,
-                    "votes": 0,
-                    "image": "/img/nominees/2026/the-last-of-us.webp"
-                },
-                {
-                    "name": "Bloodborne (2015, PS4)",
-                    "winner": false,
-                    "votes": 0,
-                    "image": "/img/nominees/2026/bloodborne.webp"
-                },
-                {
-                    "name": "Astro Bot (2024, PS5)",
-                    "winner": false,
-                    "votes": 0,
-                    "image": "/img/nominees/2026/astro-bot.webp"
-                },
-                {
-                    "name": "Shadow of the Colossus (2005, PS2)",
-                    "winner": false,
-                    "votes": 0,
-                    "image": "/img/nominees/2026/shadow-of-the-colossus.webp"
-                },
-                {
-                    "name": "inFAMOUS 2 (2011, PS3)",
-                    "winner": false,
-                    "votes": 0,
-                    "image": "/img/nominees/2026/infamous-2.webp"
-                }
-            ]
-        },
-        {
-            "name": "Best DLC of 2026",
-            "description": "The best downloadable content (DLC) released for an existing game. The game does not have to be from this year, but the DLC itself does.",
-            "order": 2,
-            "nominees": [
-                {
                     "name": "DOOM: The Dark Ages | Revelations",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 2,
                     "image": "/img/nominees/2026/doom-the-dark-ages-revelations.webp"
                 },
                 {
                     "name": "Pokémon Pokopia: Bubbly Basin",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/pokemon-pokopia-bubbly-basin.webp"
                 },
                 {
@@ -76,8 +33,51 @@
                 {
                     "name": "Dave the Diver: In the Jungle",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/dave-the-diver-in-the-jungle.webp"
+                }
+            ]
+        },
+        {
+            "name": "Best PlayStation Exclusive Game of All Time",
+            "description": "The best game that is exclusive to any PlayStation platform (PS1-5). The games must have been exclusive to PlayStation console(s) for at least two full years (24 months).",
+            "order": 2,
+            "nominees": [
+                {
+                    "name": "Metal Gear Solid 3: Snake Eater (2004, PS2)",
+                    "winner": false,
+                    "votes": 1,
+                    "image": "/img/nominees/2026/metal-gear-solid-3-snake-eater.webp"
+                },
+                {
+                    "name": "The Last of Us (2013, PS3)",
+                    "winner": false,
+                    "votes": 2,
+                    "image": "/img/nominees/2026/the-last-of-us.webp"
+                },
+                {
+                    "name": "Bloodborne (2015, PS4)",
+                    "winner": false,
+                    "votes": 1,
+                    "image": "/img/nominees/2026/bloodborne.webp"
+                },
+                {
+                    "name": "Astro Bot (2024, PS5)",
+                    "winner": true,
+                    "votes": 3,
+                    "image": "/img/nominees/2026/astro-bot.webp"
+                },
+                {
+                    "name": "Shadow of the Colossus (2005, PS2)",
+                    "winner": false,
+                    "votes": 0,
+                    "image": "/img/nominees/2026/shadow-of-the-colossus.webp"
+                },
+                {
+                    "name": "inFAMOUS 2 (2011, PS3)",
+                    "winner": false,
+                    "votes": 2,
+                    "image": "/img/nominees/2026/infamous-2.webp"
                 }
             ]
         },
@@ -89,25 +89,25 @@
                 {
                     "name": "Fortnite",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
+                    "image": "/img/nominees/2026/fortnite.webp"
+                },
+                {
+                    "name": "Fortnite",
+                    "winner": true,
+                    "votes": 3,
                     "image": "/img/nominees/2026/fortnite.webp"
                 },
                 {
                     "name": "Fortnite",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/fortnite.webp"
                 },
                 {
                     "name": "Fortnite",
                     "winner": false,
-                    "votes": 0,
-                    "image": "/img/nominees/2026/fortnite.webp"
-                },
-                {
-                    "name": "Fortnite",
-                    "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/fortnite.webp"
                 },
                 {
@@ -126,19 +126,19 @@
                 {
                     "name": "The Blood of Dawnwalker",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/the-blood-of-dawnwalker.webp"
                 },
                 {
                     "name": "Phantom Blade Zero",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 5,
                     "image": "/img/nominees/2026/phantom-blade-zero.webp"
                 },
                 {
                     "name": "Nioh 3",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/nioh-3.webp"
                 },
                 {
@@ -157,29 +157,29 @@
                 {
                     "name": "Flower in a Hurricane",
                     "subtitle": "Justice ft. Tame Impala, SZA, and King Gizzard & the Lizard Wizard (Grand Theft Auto VI)",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 2,
                     "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
                 },
                 {
                     "name": "Sling Sling Sling",
                     "subtitle": "Mouse: P.I. For Hire",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/mouse-pi-for-hire.webp"
                 },
                 {
                     "name": "guillotina",
                     "subtitle": "Mewgenics",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/mewgenics.webp"
                 },
                 {
                     "name": "First Light",
                     "subtitle": "Lana Del Rey & David Arnold (007 First Light)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/007-first-light.webp"
                 },
                 {
@@ -200,14 +200,14 @@
                     "name": "One Winged Angel",
                     "subtitle": "Nobuo Uematsu (Final Fantasy VII, 1997)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 4,
                     "image": "/img/nominees/2026/final-fantasy-vii.webp"
                 },
                 {
                     "name": "Still Alive",
                     "subtitle": "Jonathan Coulton (Portal, 2007)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/portal.webp"
                 },
                 {
@@ -228,14 +228,14 @@
                     "name": "Gerudo Valley",
                     "subtitle": "Koji Kondo (The Legend of Zelda: Ocarina of Time, 1998)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time.webp"
                 },
                 {
                     "name": "Rainbow Road",
                     "subtitle": "Kenta Nagata (Mario Kart 64, 1996)",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 5,
                     "image": "/img/nominees/2026/mario-kart-64.webp"
                 },
                 {
@@ -254,14 +254,14 @@
             "nominees": [
                 {
                     "name": "007 First Light",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 4,
                     "image": "/img/nominees/2026/007-first-light.webp"
                 },
                 {
                     "name": "Gears of War: E-Day",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/gears-of-war-e-day.webp"
                 },
                 {
@@ -273,13 +273,13 @@
                 {
                     "name": "Warhammer 40,000: Boltgun 2",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/warhammer-40000-boltgun-2.webp"
                 },
                 {
                     "name": "Marathon",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/marathon.webp"
                 }
             ]
@@ -291,14 +291,14 @@
             "nominees": [
                 {
                     "name": "Grand Theft Auto VI",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 3,
                     "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
                 },
                 {
                     "name": "Mina the Hollower",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/mina-the-hollower.webp"
                 },
                 {
@@ -310,7 +310,7 @@
                 {
                     "name": "The Legend of Zelda: Ocarina of Time (Remake)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 3,
                     "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
                 },
                 {
@@ -328,14 +328,14 @@
             "nominees": [
                 {
                     "name": "Grand Theft Auto VI",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 5,
                     "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
                 },
                 {
                     "name": "Resident Evil Requiem",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 3,
                     "image": "/img/nominees/2026/resident-evil-requiem.webp"
                 },
                 {
@@ -353,7 +353,7 @@
                 {
                     "name": "Pragmata",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/pragmata.webp"
                 }
             ]
@@ -365,38 +365,38 @@
             "nominees": [
                 {
                     "name": "Banjo-Kazooie",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 2,
                     "image": "/img/nominees/2026/banjo-kazooie.webp"
                 },
                 {
                     "name": "F-Zero",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/f-zero.webp"
                 },
                 {
                     "name": "Jak & Daxter",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/jak-and-daxter.webp"
                 },
                 {
                     "name": "Portal",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/portal.webp"
                 },
                 {
                     "name": "inFAMOUS",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/infamous.webp"
                 },
                 {
                     "name": "Driver",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/driver.webp"
                 }
             ]
@@ -408,14 +408,14 @@
             "nominees": [
                 {
                     "name": "Grand Theft Auto VI",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 3,
                     "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
                 },
                 {
                     "name": "Mouse: P.I. For Hire",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 3,
                     "image": "/img/nominees/2026/mouse-pi-for-hire.webp"
                 },
                 {
@@ -427,13 +427,13 @@
                 {
                     "name": "Control Resonant",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/control-resonant.webp"
                 },
                 {
                     "name": "The Legend of Zelda: Ocarina of Time (Remake)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
                 }
             ]
@@ -446,15 +446,15 @@
                 {
                     "name": "Manni L. Perez",
                     "subtitle": "Lucia Caminos (Grand Theft Auto VI)",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 6,
                     "image": "/img/nominees/2026/manni-l-perez.webp"
                 },
                 {
                     "name": "Angela Sant'Albano",
                     "subtitle": "Grace Ashcroft (Resident Evil Requiem)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/angela-sant-albano.webp"
                 },
                 {
@@ -468,7 +468,7 @@
                     "name": "Grace Saif",
                     "subtitle": "Diana (Pragmata)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/grace-saif.webp"
                 },
                 {
@@ -487,14 +487,14 @@
             "nominees": [
                 {
                     "name": "Grand Theft Auto VI",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 4,
                     "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
                 },
                 {
                     "name": "Resident Evil Requiem",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 4,
                     "image": "/img/nominees/2026/resident-evil-requiem.webp"
                 },
                 {
@@ -518,7 +518,7 @@
                 {
                     "name": "Control Resonant",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/control-resonant.webp"
                 }
             ]
@@ -530,26 +530,26 @@
             "nominees": [
                 {
                     "name": "The Legend of Zelda: Ocarina of Time (Remake)",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 4,
                     "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
                 },
                 {
                     "name": "Resident Evil Requiem",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/resident-evil-requiem.webp"
                 },
                 {
                     "name": "Don't Stop, Girlypop!",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/dont-stop-girlypop.webp"
                 },
                 {
                     "name": "Mina the Hollower",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/mina-the-hollower.webp"
                 }
             ]
@@ -561,8 +561,8 @@
             "nominees": [
                 {
                     "name": "Mina the Hollower",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 4,
                     "image": "/img/nominees/2026/mina-the-hollower.webp"
                 },
                 {
@@ -574,19 +574,19 @@
                 {
                     "name": "Mewgenics",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/mewgenics.webp"
                 },
                 {
                     "name": "Don't Stop, Girlypop!",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/dont-stop-girlypop.webp"
                 },
                 {
                     "name": "Big Walk",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/big-walk.webp"
                 }
             ]
@@ -610,26 +610,26 @@
                 },
                 {
                     "name": "Grand Theft Auto VI",
-                    "winner": false,
-                    "votes": 0,
+                    "winner": true,
+                    "votes": 5,
                     "image": "/img/nominees/2026/grand-theft-auto-vi.webp"
                 },
                 {
                     "name": "Phantom Blade Zero",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/phantom-blade-zero.webp"
                 },
                 {
                     "name": "Resident Evil Requiem",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 2,
                     "image": "/img/nominees/2026/resident-evil-requiem.webp"
                 },
                 {
                     "name": "The Legend of Zelda: Ocarina of Time (Remake)",
                     "winner": false,
-                    "votes": 0,
+                    "votes": 1,
                     "image": "/img/nominees/2026/the-legend-of-zelda-ocarina-of-time-remake.webp"
                 }
             ]

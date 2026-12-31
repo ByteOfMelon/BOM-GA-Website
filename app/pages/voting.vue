@@ -11,6 +11,7 @@
 			</div>
 		</div>
 		
+		<!-- 
 		<div class="flex flex-col items-center space-y-8 text-center w-full">
 			<h1 class="text-3xl sm:text-5xl font-extrabold mb-4 grad-title text-shadow-lg">Vote Now!</h1>
 			<div class="card justify-center items-center px-4 sm:px-12 py-4 flex flex-col space-y-4">
@@ -24,6 +25,7 @@
 				</NuxtLink>
 			</div>
 		</div> 
+		-->
 	</div>
 </template>
 
