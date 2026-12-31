@@ -1,1 +1,0 @@
-import{W as e,it as t,nt as n}from"#entry";import{t as r}from"./DHCax_WK.js";var i={};function a(r,i){return n(),e(`strong`,null,[t(r.$slots,`default`)])}var o=Object.assign(r(i,[[`render`,a]]),{__name:`ProseStrong`});export{o as default};
